@@ -1,0 +1,1 @@
+{"id":"msg_c2d2c8901fbc","type":"message","role":"assistant","model":"Qwen3-Max-Thinking","content":[{"type":"text","text":"收到消息，无需使用工具"}],"stop_reason":"end_turn","stop_sequence":null,"usage":{"input_tokens":1,"output_tokens":1}}

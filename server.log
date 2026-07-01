@@ -1,0 +1,11 @@
+[2026-07-01 15:35:37] INFO \U0001f527 ×¢²áËùÓĞ¹¤¾ß (Ä£Ê½: code)...
+[2026-07-01 15:35:37] INFO \u2705 ËùÓĞ¹¤¾ß×¢²áÍê³É£¨code Ä£Ê½£©
+INFO:     Started server process [9696]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 10048] error while attempting to bind on address ('0.0.0.0', 8000): [winerror 10048] Í¨³£Ã¿¸öÌ×½Ó×ÖµØÖ·(Ğ­Òé/ÍøÂçµØÖ·/¶Ë¿Ú)Ö»ÔÊĞíÊ¹ÓÃÒ»´Î¡£
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+=== ä¿®æ”¹å·²åŠ è½½ (2026-06-30 18:30) ===
+[å¯åŠ¨] qwen2api v0.6.0 å¯åŠ¨ä¸­...
+   æœåŠ¡åœ°å€: http://0.0.0.0:8000
